@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Hub – Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="cropped_circle_image.png">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <div class="dashboard-box">
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <div class="dashboard-title" id="courseTitle">Your Learning Dashboard</div>
+                    <div class="dashboard-subtitle" id="courseSubtitle">Access your purchased courses and track your progress.</div>
+                </div>
+                <div class="dashboard-actions">
+                    <button class="btn-ghost" id="backToHome">
+                        <span>←</span>
+                        <span>Browse Courses</span>
+                    </button>
+                    <button class="btn-outline" id="logoutBtn">
+                        <span>🚪</span>
+                        <span>Logout</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="course-selector" id="courseSelector" style="display: none;">
+                <h3>Your Courses</h3>
+                <div class="course-tabs" id="courseTabs">
+                    <!-- Course tabs will be populated here -->
+                </div>
+            </div>
+
+            <section class="dashboard-body">
+                <div class="video-shell">
+                    <div class="video-inner" id="videoPlayer">
+                        <!-- iframe injected via dashboard.js -->
+                    </div>
+                </div>
+                <div class="course-info-panel" id="courseInfoPanel">
+                    <div class="course-info-header">
+                        <div class="course-info-title" id="infoTitle">No course unlocked yet</div>
+                        <div class="course-progress" id="courseProgress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="course-info-meta" id="infoMeta">
+                        <span>Duration —</span>
+                        <span>Lessons —</span>
+                        <span>Level —</span>
+                    </div>
+                    <p class="course-info-description" id="infoDescription">
+                        Purchase a course from the home page to see its lessons, progress, and curated YouTube playlist here.
+                    </p>
+                    <div class="lesson-section">
+                        <h4>Course Content</h4>
+                        <ul class="lesson-list" id="lessonList">
+                            <li>1. Introduction</li>
+                            <li>2. Unlock a course to reveal more lessons</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
+

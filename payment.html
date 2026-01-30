@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Learning Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="cropped_circle_image.png">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1>Complete Payment</h1>
+            <p class="subtitle" id="courseInfo">Processing payment for your course</p>
+            
+            <div class="course-summary" id="courseSummary">
+                <!-- Course details will be populated here -->
+            </div>
+            
+            <form id="paymentForm">
+                <div class="form-group">
+                    <label for="cardNumber">Card Number</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">💳</span>
+                        <input 
+                            type="text" 
+                            id="cardNumber" 
+                            placeholder="1234 5678 9012 3456"
+                            required
+                            maxlength="19"
+                        >
+                    </div>
+                </div>
+                
+                <div style="display: flex; gap: 16px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label for="expiryDate">Expiry Date</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">📅</span>
+                            <input 
+                                type="text" 
+                                id="expiryDate" 
+                                placeholder="MM/YY"
+                                required
+                                maxlength="5"
+                            >
+                        </div>
+                    </div>
+                    
+                    <div class="form-group" style="flex: 1;">
+                        <label for="cvv">CVV</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input 
+                                type="text" 
+                                id="cvv" 
+                                placeholder="123"
+                                required
+                                maxlength="4"
+                            >
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cardName">Cardholder Name</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">👤</span>
+                        <input 
+                            type="text" 
+                            id="cardName" 
+                            placeholder="John Doe"
+                            required
+                        >
+                    </div>
+                </div>
+                
+                <button type="submit" class="login-btn" id="payBtn">
+                    <span class="btn-text">Pay Now</span>
+                </button>
+                
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+                <div id="successMessage" class="success-message" style="display: none;"></div>
+            </form>
+            
+            <div class="footer-links">
+                <a href="/home" class="link">← Back to Courses</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="payment.js"></script>
+</body>
+</html>

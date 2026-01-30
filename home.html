@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Hub – Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="cropped_circle_image.png">
+</head>
+<body>
+    <div class="home-container">
+        <div class="home-box">
+            <div class="floating-elements">
+                <div class="float-element float-1"></div>
+                <div class="float-element float-2"></div>
+                <div class="float-element float-3"></div>
+            </div>
+            <header class="home-header">
+                <div class="brand">
+                    <div class="brand-logo">LH</div>
+                    <div class="brand-text">
+                        <span>Learning Hub</span>
+                        <span>Elevate your skills</span>
+                    </div>
+                </div>
+                <div class="home-user">
+                    <span>Logged in as</span>
+                    <span class="home-user-name" id="homeUsername">Guest</span>
+                    <button class="home-nav-btn" id="gotoDashboard">
+                        Dashboard →
+                    </button>
+                </div>
+            </header>
+
+            <main class="home-body">
+                <section class="hero-section">
+                    <h1 class="home-hero-title">Master <span>cutting-edge</span> technology</h1>
+                    <p class="home-hero-subtitle">
+                        Join thousands of developers learning from industry experts. Get hands-on experience with real projects and advance your career.
+                    </p>
+                    <div class="home-badges">
+                        <span class="badge">Expert Instructors</span>
+                        <span class="badge badge-outline">Project-Based</span>
+                        <span class="badge">Career Support</span>
+                        <span class="badge badge-premium">Lifetime Access</span>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <div class="stat-label">Students</div>
+                            <div class="stat-value">25,000+</div>
+                            <div class="stat-caption">Active learners</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">Rating</div>
+                            <div class="stat-value">4.9/5</div>
+                            <div class="stat-caption">Course quality</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">Content</div>
+                            <div class="stat-value">400+</div>
+                            <div class="stat-caption">Hours of video</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">Success</div>
+                            <div class="stat-value">89%</div>
+                            <div class="stat-caption">Job placement</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="courses-section">
+                    <div class="courses-header">
+                        <h2 class="courses-title">Explore Courses</h2>
+                        <div class="search-filter-bar">
+                            <div class="search-box">
+                                <input type="text" id="searchInput" placeholder="Search courses..." class="search-input">
+                                <span class="search-icon">🔍</span>
+                            </div>
+                            <div class="filter-tabs" id="filterTabs">
+                                <button class="filter-tab active" data-filter="all">All</button>
+                                <button class="filter-tab" data-filter="FRONTEND">Frontend</button>
+                                <button class="filter-tab" data-filter="BACKEND">Backend</button>
+                                <button class="filter-tab" data-filter="AI/ML">AI/ML</button>
+                                <button class="filter-tab" data-filter="MOBILE">Mobile</button>
+                                <button class="filter-tab" data-filter="CLOUD">Cloud</button>
+                                <button class="filter-tab" data-filter="BLOCKCHAIN">Web3</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-grid" id="courseGrid">
+                        <!-- populated via home.js -->
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>
+
